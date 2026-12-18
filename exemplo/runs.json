@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "name": "Water Main A",
+      "diameter_mm": 800,
+      "distance_m": 1240,
+      "leak_lpm": 2.5,
+      "blockage_pct": 12,
+      "pressure_bar": 6.2
+    },
+    {
+      "name": "Gas Feeder 7",
+      "diameter_mm": 400,
+      "distance_m": 860,
+      "leak_lpm": 0.8,
+      "blockage_pct": 4,
+      "pressure_bar": 11.5
+    },
+    {
+      "name": "Sewer Trunk 3",
+      "diameter_mm": 1200,
+      "distance_m": 2100,
+      "leak_lpm": 6.0,
+      "blockage_pct": 38,
+      "pressure_bar": 2.1
+    },
+    {
+      "name": "Oil Lateral 2",
+      "diameter_mm": 300,
+      "distance_m": 540,
+      "leak_lpm": 4.2,
+      "blockage_pct": 18,
+      "pressure_bar": 14.0
+    },
+    {
+      "name": "Cooling Loop",
+      "diameter_mm": 600,
+      "distance_m": 980,
+      "leak_lpm": 0.3,
+      "blockage_pct": 7,
+      "pressure_bar": 5.4
+    }
+  ]
+}
